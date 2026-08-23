@@ -34,3 +34,9 @@ https://github.com/IVPozdnyakova/DozsAsCode.git[ссылка на репозит
 
 //комментарий
 
+[plantuml]
+....
+@startuml
+Alice -> Bob : hello
+@enduml
+....
